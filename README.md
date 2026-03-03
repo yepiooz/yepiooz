@@ -25,7 +25,7 @@ Here are some technologies I work with
   <table>
     <tr>
       <td align="center" width="96">
-        <img src="./icons/rust.svg" alt="Rust" width="48" height="48" />
+        <img src="./icons/Rust.svg" alt="Rust" width="48" height="48" />
         <br />Rust
       </td>
       <td align="center" width="96">
@@ -37,7 +37,7 @@ Here are some technologies I work with
         <br />C++
       </td>
       <td align="center" width="96">
-        <img src="./icons/kotlin.svg" alt="Kotlin" width="48" height="48" />
+        <img src="./icons/Kotlin.svg" alt="Kotlin" width="48" height="48" />
         <br />Kotlin
       </td>
       <td align="center" width="96">
@@ -62,16 +62,16 @@ Here are some technologies I work with
         <br />Redis
       </td>
       <td align="center" width="96">
-        <img src="./icons/docker.svg" alt="Docker" width="48" height="48" />
+        <img src="./icons/Docker.svg" alt="Docker" width="48" height="48" />
         <br />Docker
       </td>
       <td align="center" width="96">
-        <img src="./icons/kubernetes.svg" alt="Kubernetes" width="48" height="48" />
+        <img src="./icons/Kubernetes.svg" alt="Kubernetes" width="48" height="48" />
         <br />K8s
       </td>
       <td align="center" width="96">
-        <img src="./icons/Gitlab-Dark.svg" alt="GitHub" width="48" height="48" />
-        <br />GitHub
+        <img src="./icons/GitLab-Dark.svg" alt="GitLab" width="48" height="48" />
+        <br />GitLab
       </td>
     </tr>
   </table>
@@ -117,3 +117,4 @@ Here are some technologies I work with
 ⭐️*May your code compile on the first try and your lifetimes be long.*
 
 </div>
+
